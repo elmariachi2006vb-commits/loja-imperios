@@ -1,1 +1,181 @@
+/* =================================
+   IMPÉRIOS - ESTILO PRINCIPAL
+================================= */
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --preto: #171717;
+  --dourado: #c5a15b;
+  --branco: #ffffff;
+  --cinza: #777777;
+  --fundo: #f7f6f3;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--branco);
+  color: var(--preto);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+/* CABEÇALHO */
+
+header {
+  background: var(--preto);
+  color: var(--branco);
+  padding: 20px 0;
+}
+
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: var(--dourado);
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--dourado);
+}
+
+/* DESTAQUE PRINCIPAL */
+
+.destaque {
+  background: #242424;
+  color: var(--branco);
+  padding: 110px 0;
+  text-align: center;
+}
+
+.subtitulo {
+  color: var(--dourado);
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.destaque h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  margin-bottom: 20px;
+  line-height: 1.15;
+}
+
+.destaque p:not(.subtitulo) {
+  color: #dddddd;
+  max-width: 550px;
+  margin: 0 auto 30px;
+}
+
+.botao {
+  display: inline-block;
+  background: var(--dourado);
+  color: var(--preto);
+  padding: 14px 27px;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  background: var(--branco);
+}
+
+/* COLEÇÃO */
+
+.colecao {
+  padding: 75px 0;
+  text-align: center;
+}
+
+.colecao h2,
+.sobre h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.colecao p,
+.sobre p {
+  color: var(--cinza);
+}
+
+/* SOBRE */
+
+.sobre {
+  background: var(--fundo);
+  padding: 65px 0;
+  text-align: center;
+}
+
+/* RODAPÉ */
+
+footer {
+  background: var(--preto);
+  color: var(--branco);
+  padding: 30px 0;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer a {
+  color: var(--dourado);
+  display: inline-block;
+  margin-top: 8px;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+  header .container {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .destaque {
+    padding: 85px 0;
+  }
+
+  .colecao {
+    padding: 55px 0;
+  }
+
+}
