@@ -7,8 +7,7 @@ const CONFIG = {
   moeda: "BRL",
   idioma: "pt-BR",
 
-  // Configurações do Supabase serão
-  // adicionadas quando criarmos o projeto.
-  supabaseUrl: "",
-  supabaseKey: ""
+  supabaseUrl: "https://ezmqtobezizqgbtdqwwo.supabase.co",
+
+  supabaseKey: "sb_publishable_FHpSXsT839H0unxVpY5teA_W5JCoumf"
 };
